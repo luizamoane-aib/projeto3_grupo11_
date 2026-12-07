@@ -53,28 +53,45 @@
         }
 
         function concatenacao() {
-            alert("Concatenação: " + ("5" + "3") +
-                  "\nAdição: " + (5 + 3));
+            let a = prompt("Introduz o primeiro número:");
+            let b = prompt("Introduz o segundo número:");
+
+            alert("Concatenação: " + (a + b) +
+                  "\nAdição: " + (Number(a) + Number(b)));
         }
 
         function converterNumber() {
-            let valor = Number("10");
-            alert(valor + 5);
+            let valor = prompt("Introduz um número:");
+            let resultado = Number(valor);
+
+            alert("Antes: " + typeof valor +
+                  "\nDepois: " + typeof resultado +
+                  "\nResultado: " + resultado);
         }
 
         function converterInt() {
-            let valor = parseInt("7.5");
-            alert(valor);
+            let valor = prompt("Introduz um número decimal:");
+            let resultado = parseInt(valor);
+
+            alert("Número original: " + valor +
+                  "\nNúmero inteiro: " + resultado);
         }
 
         function converterFloat() {
-            let valor = parseFloat("7.5");
-            alert(valor);
+            let valor = prompt("Introduz um número decimal:");
+            let resultado = parseFloat(valor);
+
+            alert("Número decimal: " + resultado +
+                  "\nTipo: " + typeof resultado);
         }
 
         function converterString() {
-            let valor = String(10);
-            alert(valor + "5");
+            let valor = Number(prompt("Introduz um número:"));
+            let resultado = String(valor);
+
+            alert("Antes: " + typeof valor +
+                  "\nDepois: " + typeof resultado +
+                  "\nResultado: " + resultado);
         }
 
         function somar() {
@@ -83,10 +100,11 @@
 
             let soma = Number(a) + Number(b);
 
-            alert("Resultado: " + soma);
+            alert("Resultado da soma: " + soma);
         }
 
     </script>
 
 </body>
 </html>
+
